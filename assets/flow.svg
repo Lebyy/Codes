@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">Codes sample flows</title>
+  <desc id="desc">Two samples: a Discord chat message goes to the chatbot sample and its remote API, or to the rank card sample with quick.db and canvacord.</desc>
+  <rect width="1080" height="220" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="218" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(26 26)"><rect width="160" height="54" rx="14" fill="#111c35" stroke="#60a5fa" stroke-opacity="0.55"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">Discord message</text><text x="14" y="41" fill="#94a3b8" font-size="11">chatbot/index.js</text></g>
+    <path d="M190 53 H230" stroke="#60a5fa" stroke-width="2.5"/><path d="M224 47 L230 53 L224 59" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <g transform="translate(238 26)"><rect width="232" height="54" rx="14" fill="#111c35" stroke="#60a5fa" stroke-opacity="0.55"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">chatbot/index.js</text><text x="14" y="41" fill="#94a3b8" font-size="11">message handler</text></g>
+    <path d="M474 53 H514" stroke="#60a5fa" stroke-width="2.5"/><path d="M508 47 L514 53 L508 59" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <g transform="translate(522 26)"><rect width="232" height="54" rx="14" fill="#111c35" stroke="#86efac" stroke-opacity="0.6"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">AffiliatePlus API</text><text x="14" y="41" fill="#94a3b8" font-size="11">chatbot endpoint</text></g>
+    <g transform="translate(26 122)"><rect width="160" height="54" rx="14" fill="#111c35" stroke="#c084fc" stroke-opacity="0.55"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">Discord message</text><text x="14" y="41" fill="#94a3b8" font-size="11">rankcardtutorial/bot.js</text></g>
+    <path d="M190 149 H230" stroke="#c084fc" stroke-width="2.5"/><path d="M224 143 L230 149 L224 155" fill="none" stroke="#c084fc" stroke-width="2.5"/>
+    <g transform="translate(238 122)"><rect width="232" height="54" rx="14" fill="#111c35" stroke="#c084fc" stroke-opacity="0.55"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">rankcardtutorial/bot.js</text><text x="14" y="41" fill="#94a3b8" font-size="11">XP handler</text></g>
+    <path d="M474 149 H514" stroke="#c084fc" stroke-width="2.5"/><path d="M508 143 L514 149 L508 155" fill="none" stroke="#c084fc" stroke-width="2.5"/>
+    <g transform="translate(522 122)"><rect width="232" height="54" rx="14" fill="#111c35" stroke="#fbbf24" stroke-opacity="0.55"/><text x="14" y="23" fill="#f8fafc" font-size="14" font-weight="700">quick.db + canvacord</text><text x="14" y="41" fill="#94a3b8" font-size="11">rank card and leaderboard</text></g>
+  </g>
+</svg>
